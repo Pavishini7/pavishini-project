@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore temples, hills, beaches and waterfalls across Tamil Nadu.">
+  <title>Tamil Nadu Tourist Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a class="brand" href="#">தமிழ்நாடு <span>TRAVEL GUIDE</span></a>
+      <a class="nav-link" href="#places">Explore places</a>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">CULTURE · NATURE · HERITAGE</p>
+      <h1>Discover the beauty<br>of <em>Tamil Nadu</em></h1>
+      <p class="intro">Temples, hills, beaches and waterfalls: plan your trip across the state.</p>
+      <a class="cta" href="#places">Explore destinations <span>↗</span></a>
+    </div>
+    <div class="hero-note">SOUTH INDIA <span>•</span> INCREDIBLE EXPERIENCES</div>
+  </header>
+
+  <main>
+    <section class="section" id="places">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR NEXT STOP</p><h2>Places to explore</h2></div>
+        <p class="muted">A little inspiration for your Tamil Nadu journey.</p>
+      </div>
+      <div class="filters">
+        <input id="searchInput" type="search" placeholder="Search a place or district..." aria-label="Search places">
+        <div class="chips" id="filterButtons">
+          <button class="chip active" data-category="All">All</button>
+          <button class="chip" data-category="Temples">Temples</button>
+          <button class="chip" data-category="Hills">Hills</button>
+          <button class="chip" data-category="Beaches">Beaches</button>
+          <button class="chip" data-category="Water">Water</button>
+          <button class="chip" data-category="Heritage">Heritage</button>
+        </div>
+      </div>
+      <div class="place-grid" id="placeGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No places match. Try another word.</p>
+    </section>
+
+    <section class="route-section">
+      <div class="route-copy">
+        <p class="eyebrow">A SAMPLE ITINERARY</p>
+        <h2>Five days.<br>Many memories.</h2>
+        <p class="muted">A quick route through some well-known destinations. Add extra days if you prefer a slower trip.</p>
+      </div>
+      <ol class="route-list">
+        <li><span>01</span> Chennai and Mahabalipuram</li>
+        <li><span>02</span> Thanjavur and Srirangam</li>
+        <li><span>03</span> Madurai</li>
+        <li><span>04</span> Rameswaram and Dhanushkodi</li>
+        <li><span>05</span> Kanyakumari</li>
+      </ol>
+    </section>
+
+    <section class="tips section">
+      <p class="eyebrow">PLAN WITH CARE</p>
+      <h2>Travel tips</h2>
+      <div class="tip-grid">
+        <article><span class="tip-icon">☀</span><h3>Best time</h3><p>November to February is comfortable for many destinations. Check local weather and rain warnings.</p></article>
+        <article><span class="tip-icon">⌁</span><h3>Getting around</h3><p>Trains and buses connect major towns. Chennai, Coimbatore, Madurai and Tiruchirappalli have major airports.</p></article>
+        <article><span class="tip-icon">✦</span><h3>Local flavours</h3><p>Try idli, dosa, filter coffee, Chettinad dishes and Madurai jigarthanda.</p></article>
+      </div>
+      <p class="safety-note">Check opening times, local guidance and safety notices before you travel.</p>
+    </section>
+  </main>
+
+  <footer><span>தமிழ்நாடு · TAMIL NADU</span><span>Explore respectfully. Leave only footprints.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
